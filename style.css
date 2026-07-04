@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --yellow-color: hsl(47, 88%, 63%);
+    --gray-color1: hsl(0, 0%, 42%);
+    --gray-color2: hsl(0, 0%, 7%);
+    --white-color: hsl(0, 0%, 100%);
+}
+
+html{
+    font-family: 'Figtree','sans-serif';
+    font-size: 16px;
+    background-color: var(--yellow-color);
+}
+
+
+.card{
+    background-color: var(--white-color);
+    border: 1px solid var(--gray-color2);
+    max-width: 300px;
+    display: block;
+    margin: 100px auto;
+    border-radius: 15px;
+    box-shadow: 7px 7px 0 0 var(--gray-color2);
+   
+}
+
+.card .article{
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+img{
+    width: 95%;
+    border-radius: 10px;
+    margin-left: 7.5px;
+}
+
+.card .learning{
+    text-align: center;
+    font-weight: 800;
+    max-width: 80px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: var(--yellow-color);
+     margin-left: 10px;
+}
+
+.card h5{
+    font-weight: 500;
+    margin: 10px 0 15px;
+     margin-left: 10px;
+}
+
+.card h3{
+    color: var(--gray-color2);
+    cursor: pointer;
+    transition: 0.03s;
+     margin-left: 10px;
+}
+
+.card h3:hover{
+    color: var(--gray-color1);
+}
+
+.card p{
+    color: var(--gray-color1);
+     margin-left: 10px;
+        
+}
+
+.card .avatar{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.card .avatar img{
+    max-width: 50%;
+    /* margin-right: 10px; */
+    margin-left: 10px;
+}
+
+/* footer{
+    font-weight: 200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+
+} */
